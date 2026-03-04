@@ -1,0 +1,28 @@
+body{
+    background-image: url(background-crew-desktop.jpg);
+     height: 100vh;
+}
+.dedadivi{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+.text{
+    color: white;
+height: 90vh;
+}
+h1{
+    font-size: 30px;
+}
